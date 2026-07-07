@@ -724,7 +724,7 @@ def main():
             )
             
     except Exception as e:
-        logging.debug(f"Error: {e}", file=sys.stderr)
+        logging.debug(f"Error: {e}")
         import traceback
         if verbose:
             traceback.print_exc()
