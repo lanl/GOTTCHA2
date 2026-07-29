@@ -73,7 +73,7 @@ GOTTCHA2 can output the profiling results in either CSV, TSV or BIOM format.
 
 Please refer to https://github.com/poeli/GOTTCHA2/wiki for more details.
 
-## Notice of Copyright Assertion (O4958)
+## Notice of Copyright Assertion (O5124)
 
 This program is Open-Source under the BSD-3 License.
  
